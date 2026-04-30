@@ -1,0 +1,15 @@
+export { default as Dashboard } from "./dashboard";
+export { default as Designer } from "./designer";
+export { default as Documents } from "./documents";
+export { default as EvaluationPage } from "./evaluation";
+export { default as GeekLayout } from "./layout";
+export { default as Knowledge } from "./knowledge";
+export { default as KnowledgeChunks } from "./knowledge-chunks";
+export { default as KnowledgeDocuments } from "./knowledge-documents";
+export { default as Management } from "./management";
+export { default as Models } from "./models";
+export { default as PublicQaPage } from "./public-qa";
+export { default as QaPage } from "./qa";
+export { default as Release } from "./release";
+export { default as TaskChunks } from "./task-chunks";
+export { default as ThemesPage } from "./themes";

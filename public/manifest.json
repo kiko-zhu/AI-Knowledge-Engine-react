@@ -1,0 +1,8 @@
+{
+  "short_name": "Kiko AI",
+  "name": "杏仁-知识引擎",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#ffd24b",
+  "background_color": "#efeee9"
+}
